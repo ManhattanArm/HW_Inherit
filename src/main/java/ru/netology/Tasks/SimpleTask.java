@@ -14,6 +14,6 @@ public class SimpleTask extends Task {
 
     @Override
     public boolean matches(String query) {
-        return getTitle().equals(query);
+        return getTitle().contains(query);
     }
 }
